@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>小码 MiniMD - 简单、好看、智能的 Markdown 编辑器</title>
+    <meta name="description" content="小码 MiniMD 是一款即开即用、好看、智能的 Markdown 编辑器。">
+    <link rel="icon" href="minimd-icon.png">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="小码 MiniMD 首页">
+          <img src="minimd-icon.png" alt="">
+          <span>小码 MiniMD</span>
+        </a>
+        <nav class="nav" aria-label="主导航">
+          <a href="#features">特色</a>
+          <a href="#ai">AI</a>
+          <a href="#download">下载</a>
+          <a href="https://www.ai2md.xyz" target="_blank" rel="noopener noreferrer">AI to MD</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" data-parallax-root>
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-stage">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">MiniMD for macOS</p>
+            <h1>AI 时代，每个人都该有一款<br>即开即用、好看、智能的<br>Markdown 编辑器</h1>
+          </div>
+          <div class="hero-media reveal" data-depth="0.16">
+            <img src="minimd-001.png" alt="小码 MiniMD 编辑器界面">
+          </div>
+        </div>
+      </section>
+
+      <section id="markdown" class="section intro-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">为什么是 Markdown</p>
+          <h2>Markdown，正在成为 AI 时代的通用文档</h2>
+        </div>
+        <div class="intro-grid">
+          <div class="intro-text reveal">
+            <p>它比 PDF 和 HTML 更轻，又比 TXT 能承载更多格式。</p>
+            <p>标题、列表、链接、图片、表格和代码，都可以保存在一个简单、开放的文本文件里。</p>
+            <p>几乎所有 AI 都能理解 Markdown。Agent 经常将工作成果保存为 <code>.md</code> 文件，我们分享的提示词、知识资料和 Skill，也越来越多地使用 Markdown 编写。</p>
+            <p class="statement">我们还缺少一种足够简单的方式来打开它。</p>
+          </div>
+          <figure class="media-shell reveal tilt-card">
+            <img src="minimd-002.png" alt="Markdown 文档示意">
+          </figure>
+        </div>
+      </section>
+
+      <section id="features" class="section feature-lead">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">产品特色</p>
+          <h2>打开、写作、保存。把注意力留给内容本身。</h2>
+        </div>
+      </section>
+
+      <section class="feature-panel light-panel">
+        <div class="panel-inner split">
+          <div class="feature-copy reveal">
+            <span class="number">01</span>
+            <h2>真正即开即用的工具</h2>
+            <p>Obsidian 等工具适合管理本地知识库，但它们往往围绕固定的文件夹、笔记结构和长期管理方式工作。</p>
+            <p>对于一份随手下载或由 AI 生成的 Markdown 文件，或者临时起意写一篇简短的文章，我们需要的是另一种工具：</p>
+            <p class="quote">新建或打开文件，写作、修改，保存。</p>
+            <p>小码 MiniMD 不要求你建立知识库，也不规定文档应该放在哪里。打开就用，关闭就保存，文档留在本地，归你所有。</p>
+          </div>
+          <figure class="plain-media reveal lift-on-hover">
+            <img src="minimd-003.gif" alt="小码 MiniMD 即开即用演示">
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature-panel gallery-panel">
+        <div class="panel-inner">
+          <div class="feature-copy centered reveal">
+            <span class="number">02</span>
+            <h2>好软件，颜值要高</h2>
+            <p>小码 MiniMD 可以在白色、暖色、深色三种背景色中切换，一键选择你最喜欢的文字主题色，所有标题、加粗和动效都将使用这个主题色。两侧侧边栏，需要时展开，不需要时收起。收起侧边栏时，就是一个纯净、高颜值的文档编辑器。</p>
+          </div>
+          <div class="theme-gallery reveal" data-gallery>
+            <img class="theme-shot shot-a" src="minimd-004.png" alt="MiniMD 白色主题界面">
+            <img class="theme-shot shot-b" src="minimd-005.png" alt="MiniMD 暖色主题界面">
+            <img class="theme-shot shot-c" src="minimd-006.png" alt="MiniMD 深色主题界面">
+            <img class="theme-shot shot-d" src="minimd-007.png" alt="MiniMD 纯净写作界面">
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-panel light-panel">
+        <div class="panel-inner compare-grid">
+          <div class="feature-copy reveal">
+            <span class="number">03</span>
+            <h2>不用记语法，所见即所得</h2>
+            <p>Markdown 是纯文本。用文本编辑器直接打开时，满屏的井号、星号、方括号和链接地址，很容易让普通用户感到不舒服。</p>
+            <p>小码 MiniMD 会把 Markdown 以简洁、美观的方式呈现出来。标题就是标题，加粗就是加粗，图片和表格也会出现在它们应该出现的位置。</p>
+            <p>选中文字，通过快捷键或浮动格式面板，就能调整标题、加粗、斜体、链接和其他格式。所有 Markdown 语法仍会在后台被忠实记录。</p>
+          </div>
+          <div class="compare-stack reveal">
+            <figure class="compare-item raw-frame">
+              <figcaption>普通文本编辑器</figcaption>
+              <img src="minimd-008.png" alt="普通文本编辑器中的 Markdown 源文件">
+            </figure>
+            <figure class="compare-item">
+              <figcaption>小码 MiniMD</figcaption>
+              <img src="minimd-009.png" alt="小码 MiniMD 中排版完成的同一篇文章">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-panel dark-panel">
+        <div class="panel-inner split">
+          <div class="feature-copy reveal">
+            <span class="number">04</span>
+            <h2>优雅地定位内容</h2>
+            <p>长文档中，找到某一段内容变得困难。</p>
+            <p>小码 MiniMD 把文档中出现的大纲和图片集中在左侧边栏。点击标题或图片，就能跳转到正文中的对应位置。</p>
+            <p>不需要时，关闭侧边栏，在无打扰的纯净空间中完成写作。</p>
+          </div>
+          <figure class="plain-media reveal dark-media lift-on-hover">
+            <img src="minimd-010.gif" alt="通过大纲和图片定位内容的演示">
+          </figure>
+        </div>
+      </section>
+
+      <section class="feature-panel light-panel">
+        <div class="panel-inner split reverse">
+          <div class="feature-copy reveal">
+            <span class="number">05</span>
+            <h2>一键整理图片</h2>
+            <p>Markdown 文件中，有的是在线图片，有的是本地图片，文件散落、名称混乱、路径容易丢失。</p>
+            <p>无论图片是在线还是本地，小码 MiniMD 都可以正常读取和渲染。它还可以一键整理文档中的所有图片，按照顺序重新命名，并统一保存到对应文件夹中。</p>
+          </div>
+          <figure class="plain-media reveal lift-on-hover">
+            <img src="minimd-011.png" alt="整理和打包图片功能界面">
+          </figure>
+        </div>
+      </section>
+
+      <section id="ai" class="ai-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">AI 写作</p>
+          <h2>你的 AI，你做主</h2>
+        </div>
+        <div class="ai-grid">
+          <article class="ai-card reveal">
+            <div class="ai-copy">
+              <span class="number">06</span>
+              <h3>AI 聊天，插入答案</h3>
+              <p>MiniMD 不捆绑任何 AI 模型。你可以选择自己惯用的任何一个模型的 API，右侧边栏呼出 AI 对话。</p>
+              <p>讨论结构、追问答案、梳理逻辑，也可以只是问一句：“接下来还能写些什么？”</p>
+              <p>遇到合适的回答，可以一键插入正文。</p>
+            </div>
+            <div class="ai-media">
+              <img src="minimd-012.gif" alt="MiniMD AI 对话演示">
+            </div>
+          </article>
+          <article class="ai-card reverse reveal">
+            <div class="ai-copy">
+              <span class="number">07</span>
+              <h3>别让复制粘贴打断写作</h3>
+              <p>修改文字，不必在编辑器和 AI 聊天中来回复制。</p>
+              <p>选中文字，就能直接原地召唤 AI。告诉它你想扩写、删减、润色、翻译还是改变语气，结果会直接出现在原文旁边。</p>
+              <p>AI 不会在你没有确认的情况下覆盖原文，你可以自己决定是否接受修改建议。</p>
+            </div>
+            <div class="ai-media">
+              <img src="minimd-013.gif" alt="MiniMD 原地召唤 AI 修改文字演示">
+            </div>
+          </article>
+          <article class="ai-card reveal">
+            <div class="ai-copy">
+              <span class="number">08</span>
+              <h3>写不下去时，让 AI 给点灵感</h3>
+              <p>在句末输入召唤字符或者按下快捷键，AI 就会根据当前上下文继续联想，你可以设定联想的字数上限。</p>
+              <p>按下 <code>Tab</code> 接受，按下 <code>Esc</code> 放弃。</p>
+              <p>它不一定替你写出最终答案，但可以提供一个新的灵感，让停下来的思路重新向前。</p>
+            </div>
+            <div class="ai-media">
+              <img src="minimd-014.gif" alt="MiniMD AI 续写灵感演示">
+            </div>
+          </article>
+          <article class="ai-card reverse reveal">
+            <div class="ai-copy">
+              <span class="number">09</span>
+              <h3>让 AI 帮你纠错</h3>
+              <p>错别字、近义词误用、词语搭配不当，人名、机构名、专有名词等前后不一致，还有明显的病句和中英文标点的误用，都是写文章时常见的错误。</p>
+              <p>召唤 AI，帮你全文扫描，一键定位，可以手动修改，也可以一键应用 AI 的修改建议。</p>
+            </div>
+            <div class="ai-media">
+              <img src="minimd-015.png" alt="MiniMD AI 审查纠错界面">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="download" class="download-section reveal">
+        <div>
+          <p class="eyebrow">Download</p>
+          <h2>下一份 Markdown，试试用小码 MiniMD 打开</h2>
+          <ul class="download-facts">
+            <li>原生 macOS 应用</li>
+            <li>Windows 版本正在开发中</li>
+          </ul>
+        </div>
+        <div class="download-actions">
+          <a class="button primary light magnetic" href="https://github.com/Sunbin2024/MiniMD" target="_blank" rel="noopener noreferrer" aria-label="GitHub 下载 小码 MiniMD">GitHub 下载</a>
+          <a class="button ghost dark-ghost magnetic" href="https://wwbuw.lanzoue.com/iOFpo3t1h0ab" target="_blank" rel="noopener noreferrer" aria-label="网盘下载 小码 MiniMD">网盘下载</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>推荐开发者的另一款免费浏览器插件 <a href="https://www.ai2md.xyz" target="_blank" rel="noopener noreferrer">AI to MD</a>：在 AI 聊天页面生成悬浮大纲，选择片段，合并导出为本地 Markdown 文件，方便用 MiniMD 管理。</p>
+      <p>如果你对科学感兴趣，欢迎来小宇宙的《<a href="https://www.xiaoyuzhoufm.com/podcast/625ea2bc493ea2f504a55bec" target="_blank" rel="noopener noreferrer">科学星球</a>》坐一坐。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
